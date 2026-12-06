@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مشروع الروبوت - Computer Graphics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🤖 مشروع الروبوت التفاعلي (HTML5 Canvas)</h2>
+        
+        <canvas id="robotCanvas" width="800" height="500"></canvas>
+
+        <div class="controls-guide">
+            <span>⬅️ ➡️ ⬆️ ⬇️ : تحريك الروبوت</span> |
+            <span><b>W / S</b> : تحريك الدراع</span> |
+            <span><b>A / D</b> : لف الرأس</span> |
+            <span><b>+ / -</b> : تكبير وتصغير</span> |
+            <span><b>R</b> : إعادة ضبط</span>
+        </div>
+    </div>
+
+    <!-- استدعاء ملفات التيم بالترتيب -->
+    <script src="background.js"></script>
+    <script src="legs.js"></script>
+    <script src="body.js"></script>
+    <script src="arms.js"></script>
+    <script src="head.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
